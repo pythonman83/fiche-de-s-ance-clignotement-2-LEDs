@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aperçu des Favicons Arduino LED</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #001f3f 0%, #003554 50%, #006494 100%);
+            color: white;
+            padding: 50px;
+            margin: 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            text-align: center;
+            color: #69F0AE;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+        .subtitle {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 50px;
+            font-size: 1.2rem;
+        }
+        .favicon-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        .favicon-item {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        .favicon-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 151, 157, 0.4);
+        }
+        .favicon-item img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 15px;
+            background: repeating-conic-gradient(#f0f0f0 0% 25%, transparent 0% 50%) 
+                        50% / 20px 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .favicon-item .size {
+            font-weight: bold;
+            color: #00979D;
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+        .favicon-item .filename {
+            color: #666;
+            font-size: 0.9rem;
+            font-family: 'Courier New', monospace;
+            word-break: break-all;
+        }
+        .usage {
+            background: rgba(0, 151, 157, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+            border-left: 4px solid #00979D;
+        }
+        .usage h3 {
+            color: #69F0AE;
+            margin-top: 0;
+        }
+        .download-all {
+            text-align: center;
+            margin-top: 30px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: linear-gradient(135deg, #00979D, #005F73);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0, 151, 157, 0.3);
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(0, 151, 157, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Favicons Arduino LED</h1>
+        <p class="subtitle">Tous les formats générés pour votre page web</p>
+        
+        <div class="favicon-grid">
+            <div class="favicon-item">
+                <img src="favicon-16x16.png" alt="16x16">
+                <div class="size">16×16</div>
+                <div class="filename">favicon-16x16.png</div>
+            </div>
+            
+            <div class="favicon-item">
+                <img src="favicon-32x32.png" alt="32x32">
+                <div class="size">32×32</div>
+                <div class="filename">favicon-32x32.png</div>
+            </div>
+            
+            <div class="favicon-item">
+                <img src="favicon-64x64.png" alt="64x64">
+                <div class="size">64×64</div>
+                <div class="filename">favicon-64x64.png</div>
+            </div>
+            
+            <div class="favicon-item">
+                <img src="favicon-128x128.png" alt="128x128">
+                <div class="size">128×128</div>
+                <div class="filename">favicon-128x128.png</div>
+            </div>
+            
+            <div class="favicon-item">
+                <img src="favicon-192x192.png" alt="192x192">
+                <div class="size">192×192</div>
+                <div class="filename">favicon-192x192.png</div>
+            </div>
+            
+            <div class="favicon-item">
+                <img src="favicon-256x256.png" alt="256x256">
+                <div class="size">256×256</div>
+                <div class="filename">favicon-256x256.png</div>
+            </div>
+            
+            <div class="favicon-item">
+                <img src="favicon-arduino-leds.png" alt="512x512">
+                <div class="size">512×512</div>
+                <div class="filename">favicon-arduino-leds.png</div>
+            </div>
+            
+            <div class="favicon-item">
+                <img src="favicon.ico" alt="ICO" style="width: 128px;">
+                <div class="size">Multi-tailles</div>
+                <div class="filename">favicon.ico</div>
+            </div>
+        </div>
+        
+        <div class="usage">
+            <h3>📋 Utilisation</h3>
+            <p>Ces favicons sont déjà intégrés dans votre page <strong>fiche-seance-leds-alternees.html</strong>.</p>
+            <p>Pour les utiliser, assurez-vous que tous les fichiers favicon sont dans le même dossier que votre fichier HTML.</p>
+            <p><strong>Design :</strong> Deux LED (rouge et verte) avec flèches d'alternance sur fond cyan Arduino.</p>
+        </div>
+        
+        <div class="download-all">
+            <a href="fiche-seance-leds-alternees.html" class="btn">
+                📄 Voir la Page Complète
+            </a>
+        </div>
+    </div>
+</body>
+</html>
